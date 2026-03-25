@@ -1,0 +1,2130 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Maquettes Professionelles FilmFlow - Téléchargez en WebP et PNG haute résolution">
+    <meta name="theme-color" content="#dc143c">
+    <meta name="og:title" content="Maquettes FilmFlow - Téléchargement HD">
+    <meta name="og:description" content="11 maquettes complètes de l'application FilmFlow">
+    
+    <!-- Bootstrap 5.3.0 -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Favicon standard -->
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+
+    <!-- Favicon haute résolution -->
+    <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192x192.png">
+
+    <!-- Apple Touch Icon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon-180x180.png">
+
+    <title>📺 Maquettes FilmFlow  | Téléchargements HD WebP/PNG</title>
+    
+    <style>
+        :root {
+            --primary: #dc143c;
+            --primary-dark: #a00a2e;
+            --primary-light: #ff6b6b;
+            --secondary: #0f0f0f;
+            --secondary-light: #1a1a1a;
+            --secondary-lighter: #2a2a2a;
+            --text-primary: #ffffff;
+            --text-secondary: #e0e0e0;
+            --text-dark: #0f0f0f;
+            --accent: #ffc107;
+            --accent-light: #ffb300;
+            --success: #28a745;
+            --light-bg: #f8f9fa;
+            --border-color: rgba(220, 20, 60, 0.2);
+            --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+            --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.15);
+            --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.2);
+            --shadow-xl: 0 16px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--secondary-light) 100%);
+            color: var(--text-primary);
+            line-height: 1.6;
+            font-size: 1rem;
+            min-height: 100vh;
+        }
+
+        /* ===== TYPOGRAPHIE ACCESSIBLE ===== */
+        p, span, li, a, button, label, h1, h2, h3, h4, h5, h6 {
+            font-size: clamp(0.95rem, 2vw, 1.25rem);
+        }
+
+        h1 { font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 800; letter-spacing: -1px; }
+        h2 { font-size: clamp(1.5rem, 4vw, 2.5rem); font-weight: 700; }
+        h3 { font-size: clamp(1.25rem, 3vw, 1.8rem); font-weight: 600; }
+        h4 { font-size: clamp(1.1rem, 2.5vw, 1.5rem); font-weight: 600; }
+        h5 { font-size: clamp(1rem, 2vw, 1.2rem); font-weight: 500; }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        a:hover {
+            color: var(--accent-light);
+            text-decoration: underline;
+        }
+
+        /* ===== NAVBAR ===== */
+        .navbar {
+            background: rgba(15, 15, 15, 0.98) !important;
+            backdrop-filter: blur(12px);
+            box-shadow: var(--shadow-lg);
+            border-bottom: 2px solid var(--border-color);
+            padding: 1rem 0;
+        }
+
+        .navbar-brand {
+            font-size: clamp(1.4rem, 3vw, 2rem);
+            font-weight: 800;
+            color: var(--primary) !important;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 0 2px 8px rgba(220, 20, 60, 0.3);
+        }
+
+        .nav-link {
+            color: var(--text-secondary) !important;
+            font-weight: 600;
+            margin: 0 0.75rem;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--accent) !important;
+            transform: translateY(-2px);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            padding: clamp(3rem, 12vw, 6rem) 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.15) 0%, transparent 70%);
+            animation: float 8s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) translateX(0px); }
+            50% { transform: translateY(-30px) translateX(20px); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            text-shadow: 2px 2px 12px rgba(0, 0, 0, 0.4);
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+            opacity: 0.95;
+            margin-bottom: 1rem;
+        }
+
+        /* ===== SECTION ===== */
+        .section {
+            padding: clamp(3rem, 10vw, 5rem) 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+            font-weight: 800;
+        }
+
+        .section-title i {
+            color: var(--accent);
+            font-size: clamp(2rem, 4vw, 3rem);
+            background: rgba(255, 193, 7, 0.1);
+            padding: clamp(1rem, 2vw, 1.5rem);
+            border-radius: 1rem;
+        }
+
+        /* ===== MOCKUP CARD ===== */
+        .mockup-card {
+            background: linear-gradient(135deg, var(--secondary-light) 0%, var(--secondary-lighter) 100%);
+            border: 1px solid var(--border-color);
+            border-radius: 1.5rem;
+            overflow: hidden;
+            margin-bottom: 3rem;
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .mockup-card:hover {
+            border-color: var(--primary);
+            box-shadow: 0 20px 60px rgba(220, 20, 60, 0.3);
+            transform: translateY(-8px);
+        }
+
+        .mockup-header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            padding: clamp(1.5rem, 3vw, 2.5rem);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .mockup-title {
+            font-size: clamp(1.3rem, 3vw, 1.8rem);
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .mockup-subtitle {
+            font-size: clamp(0.95rem, 2vw, 1.1rem);
+            color: var(--text-secondary);
+        }
+
+        .mockup-body {
+            padding: clamp(2rem, 4vw, 3rem);
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .mockup-description {
+            font-size: clamp(0.95rem, 2vw, 1.1rem);
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .mockup-preview {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+            border: 2px solid var(--border-color);
+            border-radius: 1rem;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 300px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mockup-image {
+            max-width: 100%;
+            max-height: 100%;
+            border-radius: 0.75rem;
+            box-shadow: var(--shadow-xl);
+        }
+
+        /* ===== SPECS BOX ===== */
+        .specs-box {
+            background: rgba(255, 193, 7, 0.08);
+            border-left: 4px solid var(--accent);
+            padding: clamp(1rem, 2vw, 1.5rem);
+            margin-bottom: 2rem;
+            border-radius: 0.5rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .specs-box strong {
+            color: var(--accent);
+            font-weight: 700;
+        }
+
+        .specs-box p {
+            margin-bottom: 0.5rem;
+            font-size: clamp(0.95rem, 2vw, 1.05rem);
+        }
+
+        .specs-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* ===== DOWNLOAD BUTTONS ===== */
+        .download-section {
+            display: flex;
+            gap: clamp(1rem, 2vw, 1.5rem);
+            flex-wrap: wrap;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .btn-download {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            padding: clamp(0.85rem, 2vw, 1.2rem) clamp(1.25rem, 3vw, 2rem);
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: var(--text-primary);
+            border: none;
+            border-radius: 0.75rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+            text-decoration: none;
+            font-size: clamp(0.95rem, 2vw, 1.1rem);
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-download::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.2);
+            transition: left 0.5s ease;
+            z-index: 0;
+        }
+
+        .btn-download:hover::before {
+            left: 100%;
+        }
+
+        .btn-download span {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-download:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(220, 20, 60, 0.4);
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+
+        .btn-download:focus {
+            outline: 2px solid var(--accent);
+            outline-offset: 3px;
+        }
+
+        .btn-download-webp {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+        }
+
+        .btn-download-png {
+            background: linear-gradient(135deg, #f093fb, #f5576c);
+        }
+
+        /* ===== FEATURE TAGS ===== */
+        .feature-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .feature-tag {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: rgba(255, 193, 7, 0.15);
+            color: var(--accent);
+            border: 1px solid var(--accent);
+            border-radius: 2rem;
+            font-size: clamp(0.85rem, 1.8vw, 0.95rem);
+            font-weight: 600;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: var(--secondary);
+            border-top: 2px solid var(--border-color);
+            padding: clamp(2.5rem, 8vw, 4rem) 0;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: clamp(2rem, 4vw, 3rem);
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h5 {
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+            font-size: clamp(1.1rem, 2vw, 1.3rem);
+            font-weight: 700;
+        }
+
+        .footer-section p, .footer-section a {
+            font-size: clamp(0.95rem, 2vw, 1.05rem);
+            color: var(--text-secondary);
+            display: block;
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            border-top: 1px solid var(--border-color);
+            padding-top: 2rem;
+            color: var(--text-secondary);
+            font-size: clamp(0.9rem, 2vw, 1rem);
+        }
+
+        /* ===== TOAST NOTIFICATION ===== */
+        .toast-notification {
+            position: fixed;
+            bottom: 2rem;
+            left: 2rem;
+            background: linear-gradient(135deg, var(--success), #1e7e34);
+            color: white;
+            padding: clamp(1rem, 2vw, 1.5rem) clamp(1.25rem, 3vw, 2rem);
+            border-radius: 0.75rem;
+            box-shadow: var(--shadow-xl);
+            z-index: 1000;
+            animation: slideInLeft 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+            font-size: clamp(0.95rem, 2vw, 1.1rem);
+            font-weight: 600;
+            max-width: 90%;
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        /* ===== SCROLL TO TOP ===== */
+        #scrollToTop {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: clamp(2.5rem, 5vw, 3.5rem);
+            height: clamp(2.5rem, 5vw, 3.5rem);
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: var(--text-primary);
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: clamp(1.25rem, 2vw, 1.75rem);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-xl);
+            transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+            z-index: 999;
+        }
+
+        #scrollToTop:hover {
+            transform: translateY(-5px) scale(1.1);
+            box-shadow: 0 16px 40px rgba(220, 20, 60, 0.4);
+        }
+
+        #scrollToTop.show {
+            display: flex;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .download-section {
+                flex-direction: column;
+            }
+
+            .btn-download {
+                width: 100%;
+            }
+
+            .mockup-preview {
+                min-height: 250px;
+                padding: 1rem;
+            }
+
+            .section-title {
+                gap: 1rem;
+                margin-bottom: 2rem;
+            }
+
+            .section-title i {
+                font-size: clamp(1.5rem, 3vw, 2rem);
+                padding: clamp(0.75rem, 1.5vw, 1rem);
+            }
+        }
+
+        @media (max-width: 480px) {
+            #scrollToTop {
+                width: 2.5rem;
+                height: 2.5rem;
+                font-size: 1.2rem;
+                bottom: 1rem;
+                right: 1rem;
+            }
+
+            .mockup-header {
+                padding: 1rem;
+            }
+
+            .mockup-body {
+                padding: 1.5rem;
+            }
+
+            .hero {
+                padding: 2rem 0;
+            }
+        }
+
+        /* ===== IMPRESSION ===== */
+        @media print {
+            body {
+                background: white;
+                color: black;
+            }
+
+            .navbar, footer, .btn-download, #scrollToTop {
+                display: none;
+            }
+
+            .mockup-card {
+                page-break-inside: avoid;
+                box-shadow: none;
+                border: 1px solid #ccc;
+            }
+        }
+
+        /* ===== HERO FLEX ===== */
+        .hero-flex {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2.5rem;
+            flex-wrap: wrap;
+        }
+
+        /* IMAGE */
+        .hero-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .hero-image img {
+            width: clamp(180px, 25vw, 320px);
+            border-radius: 50%;
+
+            /* Style premium */
+            box-shadow: 0 0 30px rgba(220, 20, 60, 0.5);
+
+            /* Animation douce */
+            animation: floatImage 4s ease-in-out infinite;
+
+            transition: all 0.3s ease;
+        }
+
+        /* Hover */
+        .hero-image img:hover {
+            transform: scale(1.05) rotate(2deg);
+            box-shadow: 0 0 40px rgba(255, 193, 7, 0.7);
+        }
+
+        /* TEXTE */
+        .hero-content {
+            flex: 1;
+            text-align: left;
+        }
+
+        /* ===== ANIMATION ===== */
+        @keyframes floatImage {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-12px);
+            }
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .hero-flex {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-content {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ======= BARRE DE NAVIGATION DE LA PAGE ============ -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top" role="navigation">
+        <div class="container-lg">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-film"></i> FilmFlow
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#mockups">Maquettes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#specs">Spécifications</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#guide">Guide</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- ======= BARRE DE NAVIGATION DE LA PAGE ============ -->
+
+
+
+    <!-- ======= SECTION BANNIÈRE DE LA PAGE ============ -->
+    <section class="hero" id="home" role="banner">
+        <div class="container-lg">
+            <div class="hero-flex">
+
+                <!-- IMAGE À GAUCHE -->
+                <div class="hero-image">
+                    <img src="images/favicon.webp" alt="FilmFlow Logo">
+                </div>
+
+                <!-- TEXTE À DROITE -->
+                <div class="hero-content">
+                    <h1>
+                        <i class="fas fa-palette"></i> Maquettes FilmFlow
+                    </h1>
+                    <p>La maquette complète et professionnelle de l'application Netflix Movie App PRO</p>
+                    <p style="font-size: clamp(0.95rem, 2vw, 1.15rem); opacity: 0.9;">
+                        11 écrans • Webp & PNG HD • Libre de droit
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ======= SECTION BANNIÈRE DE LA PAGE ============ -->
+
+
+
+
+    <!-- ===== CONTENU PRINCIPAL ====== -->
+    <main class="container-lg" role="main">
+
+        <!-- ===== MAQUETTE 1: NAVBAR ===== -->
+        <section class="section" id="mockups">
+            <div class="section-title">
+                <i class="fas fa-bars"></i>
+                <div>
+                    <h2>1️⃣ Barre de navigation</h2>
+                </div>
+            </div>
+
+            <div class="mockup-card">
+                <div class="mockup-header">
+                    <div class="mockup-title">Navigation sticky - responsive</div>
+                    <div class="mockup-subtitle">Barre fixe en haut avec logo, menu et boutons d'action</div>
+                </div>
+
+                <div class="mockup-body">
+                    <p class="mockup-description">
+                        Navbar sticky positionnée en haut de la page. <br> Contient le logo FilmFlow, 
+                        les liens de navigation (Accueil, Films, Favoris, À propos) <br> et un bouton de recherche. 
+                        Responsive avec menu burger sur mobile.
+                    </p>
+
+                    <div class="feature-tags">
+                        <span class="feature-tag">📌 Sticky top</span>
+                        <span class="feature-tag">📱 Responsive</span>
+                        <span class="feature-tag">🎨 Animée</span>
+                    </div>
+
+                    <div class="mockup-preview">
+                        <canvas id="canvas-navbar"></canvas>
+                    </div>
+
+                    <div class="specs-box">
+                        <strong style="font-size: 1.2rem;">📊 Spécifications techniques</strong>
+                        <p><strong>Hauteur :</strong> 60-70px (responsive)</p>
+                        <p><strong>Position :</strong> Sticky top | z-index: 1000</p>
+                        <p><strong>Logo :</strong> 50px avec texte "FilmFlow"</p>
+                        <p><strong>Menu :</strong> 4+ items avec hover effects</p>
+                        <p><strong>Couleur :</strong> Noir #0f0f0f avec gradient + accent or</p>
+                        <p><strong>Mobile :</strong> Menu burger (hamburger) avec collapse</p>
+                    </div>
+
+                    <div class="download-section">
+                        <button class="btn-download btn-download-webp" onclick="downloadCanvas('navbar', 'webp')">
+                            <span><i class="fas fa-download"></i> WebP (1920×70)</span>
+                        </button>
+                        <button class="btn-download btn-download-png" onclick="downloadCanvas('navbar', 'png')">
+                            <span><i class="fas fa-download"></i> PNG (1920×70)</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ===== MAQUETTE 1: NAVBAR ===== -->
+
+
+        <!-- ===== MAQUETTE 2: HERO ===== -->
+        <section class="section">
+            <div class="section-title">
+                <i class="fas fa-star"></i>
+                <div>
+                    <h2>2️⃣ Section hero</h2>
+                </div>
+            </div>
+
+            <div class="mockup-card">
+                <div class="mockup-header">
+                    <div class="mockup-title">Hero section - écran d'accueil</div>
+                    <div class="mockup-subtitle">Grande bannière d'accueil avec CTA</div>
+                </div>
+
+                <div class="mockup-body">
+                    <p class="mockup-description">
+                        Section hero spectaculaire au-dessus de la ligne de flottaison. <br> 
+                        Gradient rouge/noir Netflix-like avec titre accrocheur, sous-titre descriptif 
+                        et bouton CTA doré pour inciter l'action.
+                    </p>
+
+                    <div class="feature-tags">
+                        <span class="feature-tag">🎬 Gradient</span>
+                        <span class="feature-tag">💫 Animée</span>
+                        <span class="feature-tag">🎯 CTA</span>
+                    </div>
+
+                    <div class="mockup-preview">
+                        <canvas id="canvas-hero"></canvas>
+                    </div>
+
+                    <div class="specs-box">
+                        <strong style="font-size: 1.2rem;">📊 Spécifications techniques</strong>
+                        <p><strong>Hauteur :</strong> 400-500px (responsive)</p>
+                        <p><strong>Gradient :</strong> #dc143c → #a00a2e</p>
+                        <p><strong>Titre :</strong> 3-3.5rem bold, text-shadow</p>
+                        <p><strong>Sous-titre :</strong> 1.2-1.4rem, opacity 0.9</p>
+                        <p><strong>Bouton CTA :</strong> #ffc107 (gold) avec hover scale</p>
+                        <p><strong>Animation :</strong> Float effect sur background, 8s infinite</p>
+                    </div>
+
+                    <div class="download-section">
+                        <button class="btn-download btn-download-webp" onclick="downloadCanvas('hero', 'webp')">
+                            <span><i class="fas fa-download"></i> WebP (1920×500)</span>
+                        </button>
+                        <button class="btn-download btn-download-png" onclick="downloadCanvas('hero', 'png')">
+                            <span><i class="fas fa-download"></i> PNG (1920×500)</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ===== MAQUETTE 2: HERO ===== -->
+
+
+
+        <!-- ===== MAQUETTE 3: GRILLE FILMS ===== -->
+        <section class="section">
+            <div class="section-title">
+                <i class="fas fa-th"></i>
+                <div>
+                    <h2>3️⃣ Grille de films</h2>
+                </div>
+            </div>
+
+            <div class="mockup-card">
+                <div class="mockup-header">
+                    <div class="mockup-title">Grille Films - Layout responsive</div>
+                    <div class="mockup-subtitle">Affichage des résultats de recherche</div>
+                </div>
+
+                <div class="mockup-body">
+                    <p class="mockup-description">
+                        Grille responsive affichant les films découverts. 4 colonnes sur desktop, 
+                        2 sur tablette, 1 sur mobile. Chaque carte contient affiche, titre, année, 
+                        genres et note. Animations hover fluides avec zoom et ombre.
+                    </p>
+
+                    <div class="feature-tags">
+                        <span class="feature-tag">📐 CSS Grid</span>
+                        <span class="feature-tag">📱 Responsive</span>
+                        <span class="feature-tag">✨ Hover FX</span>
+                    </div>
+
+                    <div class="mockup-preview">
+                        <canvas id="canvas-grid"></canvas>
+                    </div>
+
+                    <div class="specs-box">
+                        <strong style="font-size: 1.2rem;">📊 Spécifications techniques</strong>
+                        <p><strong>Desktop :</strong> 4 colonnes | 280px × 420px par carte</p>
+                        <p><strong>Tablette :</strong> 2 colonnes | 240px × 360px</p>
+                        <p><strong>Mobile :</strong> 1 colonne | Full-width avec padding</p>
+                        <p><strong>Gap :</strong> 20px entre cartes</p>
+                        <p><strong>Poster :</strong> 280×350px, object-fit cover</p>
+                        <p><strong>Hover :</strong> scale(1.05) + box-shadow + translateY(-4px)</p>
+                    </div>
+
+                    <div class="download-section">
+                        <button class="btn-download btn-download-webp" onclick="downloadCanvas('grid', 'webp')">
+                            <span><i class="fas fa-download"></i> WebP (1920×550)</span>
+                        </button>
+                        <button class="btn-download btn-download-png" onclick="downloadCanvas('grid', 'png')">
+                            <span><i class="fas fa-download"></i> PNG (1920×550)</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ===== MAQUETTE 3: GRILLE FILMS ===== -->
+
+
+
+        <!-- ===== MAQUETTE 4: MODAL ===== -->
+        <section class="section">
+            <div class="section-title">
+                <i class="fas fa-window-maximize"></i>
+                <div>
+                    <h2>4️⃣ Modal - Détails du film</h2>
+                </div>
+            </div>
+
+            <div class="mockup-card">
+                <div class="mockup-header">
+                    <div class="mockup-title">Modal popup - Détails complets</div>
+                    <div class="mockup-subtitle">Fenêtre modale avec toutes les infos du film</div>
+                </div>
+
+                <div class="mockup-body">
+                    <p class="mockup-description">
+                        Fenêtre modale élégante affichant les détails complets du film sélectionné. <br> 
+                        Layout 2 colonnes: poster gauche, infos droite. <br> Contient titre, synopsis, 
+                        genres, note, année, durée, bande-annonce et providers.
+                    </p>
+
+                    <div class="feature-tags">
+                        <span class="feature-tag">🎬 Modal</span>
+                        <span class="feature-tag">📐 2 colonnes</span>
+                        <span class="feature-tag">🎨 Responsive</span>
+                    </div>
+
+                    <div class="mockup-preview" style="min-height: 450px;">
+                        <canvas id="canvas-modal"></canvas>
+                    </div>
+
+                    <div class="specs-box">
+                        <strong style="font-size: 1.2rem;">📊 Spécifications techniques</strong>
+                        <p><strong>Max-width :</strong> 900px (centré)</p>
+                        <p><strong>Backdrop :</strong> rgba(0,0,0,0.8) blur(5px)</p>
+                        <p><strong>Poster :</strong> 250×350px, border-radius 10px</p>
+                        <p><strong>Contenu :</strong> 2 colonnes desktop, 1 mobile</p>
+                        <p><strong>Fermeture :</strong> Croix en haut-droit + Esc key</p>
+                        <p><strong>Animations :</strong> Fade-in + scale(0.8→1) 300ms</p>
+                    </div>
+
+                    <div class="download-section">
+                        <button class="btn-download btn-download-webp" onclick="downloadCanvas('modal', 'webp')">
+                            <span><i class="fas fa-download"></i> WebP (900×650)</span>
+                        </button>
+                        <button class="btn-download btn-download-png" onclick="downloadCanvas('modal', 'png')">
+                            <span><i class="fas fa-download"></i> PNG (900×650)</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ===== MAQUETTE 4: MODAL ===== -->
+
+
+
+        <!-- ===== MAQUETTE 5: BANDE-ANNONCE ===== -->
+        <section class="section">
+            <div class="section-title">
+                <i class="fas fa-play-circle"></i>
+                <div>
+                    <h2>5️⃣ Lecteur bande-annonce</h2>
+                </div>
+            </div>
+
+            <div class="mockup-card">
+                <div class="mockup-header">
+                    <div class="mockup-title">Video Trailer - YouTube Embedded</div>
+                    <div class="mockup-subtitle">Lecteur intégré avec contrôles</div>
+                </div>
+
+                <div class="mockup-body">
+                    <p class="mockup-description">
+                        Lecteur vidéo YouTube intégré directement dans le modal. <br>
+                        Ratio 16:9 responsive, contrôles YouTube actifs (play, volume, fullscreen). <br>
+                        Fallback si vidéo non disponible.
+                    </p>
+
+                    <div class="feature-tags">
+                        <span class="feature-tag">🎥 YouTube</span>
+                        <span class="feature-tag">📹 16:9</span>
+                        <span class="feature-tag">⚙️ Contrôles</span>
+                    </div>
+
+                    <div class="mockup-preview" style="min-height: 400px;">
+                        <canvas id="canvas-trailer"></canvas>
+                    </div>
+
+                    <div class="specs-box">
+                        <strong style="font-size: 1.2rem;">📊 Spécifications techniques</strong>
+                        <p><strong>Ratio:</strong> 16:9 (1920×1080)</p>
+                        <p><strong>Container:</strong> Max-width 100%, padding-bottom trick</p>
+                        <p><strong>iframe:</strong> Allowfullscreen, allow autoplay</p>
+                        <p><strong>Controls:</strong> YouTube controls activés</p>
+                        <p><strong>Border:</strong> border-radius 10px</p>
+                        <p><strong>Fallback:</strong> Message si video non dispo</p>
+                    </div>
+
+                    <div class="download-section">
+                        <button class="btn-download btn-download-webp" onclick="downloadCanvas('trailer', 'webp')">
+                            <span><i class="fas fa-download"></i> WebP (1920×1080)</span>
+                        </button>
+                        <button class="btn-download btn-download-png" onclick="downloadCanvas('trailer', 'png')">
+                            <span><i class="fas fa-download"></i> PNG (1920×1080)</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== MAQUETTE 6: PROVIDERS ===== -->
+        <section class="section">
+            <div class="section-title">
+                <i class="fas fa-tv"></i>
+                <div>
+                    <h2>6️⃣ Plateformes de streaming</h2>
+                </div>
+            </div>
+
+            <div class="mockup-card">
+                <div class="mockup-header">
+                    <div class="mockup-title">Streaming providers - Logos & Links</div>
+                    <div class="mockup-subtitle">Où regarder le film</div>
+                </div>
+
+                <div class="mockup-body">
+                    <p class="mockup-description">
+                        Affichage des logos des plateformes où le film est disponible. <br> 
+                        3 catégories: Streaming (abonnement), Location (louer) et Achat. <br>
+                        Logos cliquables redirigeant vers l'offre officielle.
+                    </p>
+
+                    <div class="feature-tags">
+                        <span class="feature-tag">📺 Netflix/Prime/etc</span>
+                        <span class="feature-tag">🔗 Clickable</span>
+                        <span class="feature-tag">📊 3 catégories</span>
+                    </div>
+
+                    <div class="mockup-preview" style="min-height: 280px;">
+                        <canvas id="canvas-providers"></canvas>
+                    </div>
+
+                    <div class="specs-box">
+                        <strong style="font-size: 1.2rem;">📊 Spécifications techniques</strong>
+                        <p><strong>Logo size :</strong> 60×60px</p>
+                        <p><strong>Gap :</strong> 15px entre logos</p>
+                        <p><strong>Catégories :</strong> Streaming | Location | Achat</p>
+                        <p><strong>Hover :</strong> brightness(1.2) + scale(1.1)</p>
+                        <p><strong>Links :</strong> target="_blank" vers JustWatch</p>
+                        <p><strong>Fallback :</strong> Message si aucun provider</p>
+                    </div>
+
+                    <div class="download-section">
+                        <button class="btn-download btn-download-webp" onclick="downloadCanvas('providers', 'webp')">
+                            <span><i class="fas fa-download"></i> WebP (1200×280)</span>
+                        </button>
+                        <button class="btn-download btn-download-png" onclick="downloadCanvas('providers', 'png')">
+                            <span><i class="fas fa-download"></i> PNG (1200×280)</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== MAQUETTE 7: RECOMMANDATIONS ===== -->
+        <section class="section">
+            <div class="section-title">
+                <i class="fas fa-fire"></i>
+                <div>
+                    <h2>7️⃣ Recommandations intelligentes</h2>
+                </div>
+            </div>
+
+            <div class="mockup-card">
+                <div class="mockup-header">
+                    <div class="mockup-title">Films similaires - 8 cartes animées</div>
+                    <div class="mockup-subtitle">La boucle infinie de découverte</div>
+                </div>
+
+                <div class="mockup-body">
+                    <p class="mockup-description">
+                        Section clé du projet ! <br> Affichage de 8 films similaires recommandés 
+                        par l'API TMDB. <br> Grille responsive avec animations cascade. <br>
+                        Cliquer sur une recommandation ouvre ses détails + nouvelles recommandations.
+                    </p>
+
+                    <div class="feature-tags">
+                        <span class="feature-tag">🔥 BONUS MAJEUR</span>
+                        <span class="feature-tag">🎬 8 cartes</span>
+                        <span class="feature-tag">✨ Cascade anim</span>
+                    </div>
+
+                    <div class="mockup-preview" style="min-height: 400px;">
+                        <canvas id="canvas-recommendations"></canvas>
+                    </div>
+
+                    <div class="specs-box">
+                        <strong style="font-size: 1.2rem;">📊 Spécifications techniques</strong>
+                        <p><strong>Total cartes :</strong> 8</p>
+                        <p><strong>Desktop :</strong> 4 colonnes | 120×180px</p>
+                        <p><strong>Tablette :</strong> 2 colonnes</p>
+                        <p><strong>Mobile :</strong> 1 colonne</p>
+                        <p><strong>Animations :</strong> nth-child cascade 0.1s-0.8s</p>
+                        <p><strong>API :</strong> /movie/{id}/similar endpoint TMDB</p>
+                    </div>
+
+                    <div class="download-section">
+                        <button class="btn-download btn-download-webp" onclick="downloadCanvas('recommendations', 'webp')">
+                            <span><i class="fas fa-download"></i> WebP (1920×380)</span>
+                        </button>
+                        <button class="btn-download btn-download-png" onclick="downloadCanvas('recommendations', 'png')">
+                            <span><i class="fas fa-download"></i> PNG (1920×380)</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== MAQUETTE 8: FAVORIS ===== -->
+        <section class="section">
+            <div class="section-title">
+                <i class="fas fa-heart"></i>
+                <div>
+                    <h2>8️⃣ Section favoris</h2>
+                </div>
+            </div>
+
+            <div class="mockup-card">
+                <div class="mockup-header">
+                    <div class="mockup-title">Mes favoris - Affichage & gestion</div>
+                    <div class="mockup-subtitle">Films sauvegardés avec localStorage</div>
+                </div>
+
+                <div class="mockup-body">
+                    <p class="mockup-description">
+                        Section affichant les films ajoutés aux favoris. <br> Grille responsive 
+                        avec compteur de favoris. <br> Possibilité de supprimer un favori. <br>
+                        Données persistantes via localStorage même après fermeture.
+                    </p>
+
+                    <div class="feature-tags">
+                        <span class="feature-tag">❤️ Favoris</span>
+                        <span class="feature-tag">💾 localStorage</span>
+                        <span class="feature-tag">⏰ Persistant</span>
+                    </div>
+
+                    <div class="mockup-preview" style="min-height: 350px;">
+                        <canvas id="canvas-favorites"></canvas>
+                    </div>
+
+                    <div class="specs-box">
+                        <strong style="font-size: 1.2rem;">📊 Spécifications techniques</strong>
+                        <p><strong>Cartes :</strong> 120×180px avec heart badge</p>
+                        <p><strong>Desktop :</strong> 6 colonnes | Tablette: 3 | Mobile: 2</p>
+                        <p><strong>Compteur :</strong> Badge en haut droit</p>
+                        <p><strong>Vide :</strong> Message placeholder si 0 favori</p>
+                        <p><strong>localStorage key :</strong> filmflow_favorites (JSON array)</p>
+                        <p><strong>Delete :</strong> Bouton trash au hover sur carte</p>
+                    </div>
+
+                    <div class="download-section">
+                        <button class="btn-download btn-download-webp" onclick="downloadCanvas('favorites', 'webp')">
+                            <span><i class="fas fa-download"></i> WebP (1920×350)</span>
+                        </button>
+                        <button class="btn-download btn-download-png" onclick="downloadCanvas('favorites', 'png')">
+                            <span><i class="fas fa-download"></i> PNG (1920×350)</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== MAQUETTE 9: AVIS ===== -->
+        <section class="section">
+            <div class="section-title">
+                <i class="fas fa-star"></i>
+                <div>
+                    <h2>9️⃣ Système d'avis & notations</h2>
+                </div>
+            </div>
+
+            <div class="mockup-card">
+                <div class="mockup-header">
+                    <div class="mockup-title">Avis utilisateurs - Formulaire & liste</div>
+                    <div class="mockup-subtitle">Système 5 étoiles avec commentaires</div>
+                </div>
+
+                <div class="mockup-body">
+                    <p class="mockup-description">
+                        Interface complète pour laisser un avis (5 étoiles interactives + textarea). <br>
+                        Affichage des avis existants en cartes avec border-left rouge, 
+                        nom utilisateur, date, note et commentaire.
+                    </p>
+
+                    <div class="feature-tags">
+                        <span class="feature-tag">⭐ 5 étoiles</span>
+                        <span class="feature-tag">💬 Commentaires</span>
+                        <span class="feature-tag">📅 Dates</span>
+                    </div>
+
+                    <div class="mockup-preview" style="min-height: 400px;">
+                        <canvas id="canvas-reviews"></canvas>
+                    </div>
+
+                    <div class="specs-box">
+                        <strong style="font-size: 1.2rem;">📊 Spécifications Techniques</strong>
+                        <p><strong>Formulaire:</strong> Étoiles interactive (hover + click)</p>
+                        <p><strong>Textarea:</strong> Min 50 chars, max 500 chars</p>
+                        <p><strong>Avis cartes:</strong> border-left 4px #dc143c</p>
+                        <p><strong>Étoiles:</strong> Couleur #ffc107 (gold)</p>
+                        <p><strong>Date format:</strong> "JJ/MM/AAAA à HH:MM"</p>
+                        <p><strong>Storage:</strong> localStorage avec key par film</p>
+                    </div>
+
+                    <div class="download-section">
+                        <button class="btn-download btn-download-webp" onclick="downloadCanvas('reviews', 'webp')">
+                            <span><i class="fas fa-download"></i> WebP (900×450)</span>
+                        </button>
+                        <button class="btn-download btn-download-png" onclick="downloadCanvas('reviews', 'png')">
+                            <span><i class="fas fa-download"></i> PNG (900×450)</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== MAQUETTE 10: MOBILE ===== -->
+        <section class="section">
+            <div class="section-title">
+                <i class="fas fa-mobile-alt"></i>
+                <div>
+                    <h2>🔟 Vue Mobile (320px)</h2>
+                </div>
+            </section>
+
+            <div class="mockup-card">
+                <div class="mockup-header">
+                    <div class="mockup-title">Mobile Layout - iPhone Responsive</div>
+                    <div class="mockup-subtitle">Adaptation complète pour petit écran</div>
+                </div>
+
+                <div class="mockup-body">
+                    <p class="mockup-description">
+                        Adaptation mobile complète. Menu burger avec collapse, 
+                        grille 1 colonne, textes redimensionnés (min 0.95rem), 
+                        touches larges (min 44px), images optimisées. Tous les critères WCAG respectés.
+                    </p>
+
+                    <div class="feature-tags">
+                        <span class="feature-tag">📱 320px</span>
+                        <span class="feature-tag">☰ Menu burger</span>
+                        <span class="feature-tag">🎯 Accessible</span>
+                    </div>
+
+                    <div class="mockup-preview" style="min-height: 600px;">
+                        <canvas id="canvas-mobile"></canvas>
+                    </div>
+
+                    <div class="specs-box">
+                        <strong style="font-size: 1.2rem;">📊 Spécifications techniques</strong>
+                        <p><strong>Viewport :</strong> 320px × 667px (iPhone 8)</p>
+                        <p><strong>Menu :</strong> Hamburger avec navbar-collapse</p>
+                        <p><strong>Grille :</strong> 1 colonne full-width + padding</p>
+                        <p><strong>Fonts :</strong> Min 0.95rem partout</p>
+                        <p><strong>Touches :</strong> Min 44×44px (targets)</p>
+                        <p><strong>Breakpoint :</strong> max-width: 768px et 480px</p>
+                    </div>
+
+                    <div class="download-section">
+                        <button class="btn-download btn-download-webp" onclick="downloadCanvas('mobile', 'webp')">
+                            <span><i class="fas fa-download"></i> WebP (320×800)</span>
+                        </button>
+                        <button class="btn-download btn-download-png" onclick="downloadCanvas('mobile', 'png')">
+                            <span><i class="fas fa-download"></i> PNG (320×800)</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== MAQUETTE 11: PALETTE COULEURS ===== -->
+        <section class="section" id="specs">
+            <div class="section-title">
+                <i class="fas fa-palette"></i>
+                <div>
+                    <h2>🎨 Palette de couleurs officielle</h2>
+                </div>
+            </div>
+
+            <div class="mockup-card">
+                <div class="mockup-header">
+                    <div class="mockup-title">Design system - Couleurs & contrastes</div>
+                    <div class="mockup-subtitle">Tous les contrastes WCAG AAA validés</div>
+                </div>
+
+                <div class="mockup-body">
+                    <p class="mockup-description">
+                        Palette complète pour cohérence design. 6 couleurs primaires + variations. <br>
+                        Tous les contrastes testés et validés WCAG AAA (ratio ≥7:1). <br>
+                        Adaptée à mode clair et sombre. <br>
+                    </p>
+
+                    <div class="feature-tags">
+                        <span class="feature-tag">🎨 Netflix-like</span>
+                        <span class="feature-tag">✅ WCAG AAA</span>
+                        <span class="feature-tag">🌙 Dark/Light</span>
+                    </div>
+
+                    <div class="mockup-preview" style="min-height: 350px;">
+                        <canvas id="canvas-colors"></canvas>
+                    </div>
+
+                    <div class="specs-box">
+                        <strong style="font-size: 1.2rem;">📊 Couleurs CSS Variables</strong>
+                        <p><strong>--primary :</strong> #dc143c (Netflix Red)</p>
+                        <p><strong>--accent :</strong> #ffc107 (Gold/Yellow)</p>
+                        <p><strong>--secondary :</strong> #0f0f0f (Noir profond)</p>
+                        <p><strong>--secondary-light :</strong> #1a1a1a (Noir léger)</p>
+                        <p><strong>--text-primary :</strong> #ffffff (Blanc pur)</p>
+                        <p><strong>--text-secondary :</strong> #e0e0e0 (Gris clair)</p>
+                    </div>
+
+                    <div class="download-section">
+                        <button class="btn-download btn-download-webp" onclick="downloadCanvas('colors', 'webp')">
+                            <span><i class="fas fa-download"></i> WebP (1200×300)</span>
+                        </button>
+                        <button class="btn-download btn-download-png" onclick="downloadCanvas('colors', 'png')">
+                            <span><i class="fas fa-download"></i> PNG (1200×300)</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== GUIDE ===== -->
+        <section class="section" id="guide">
+            <div class="section-title">
+                <i class="fas fa-book"></i>
+                <div>
+                    <h2>📖 Guide d'utilisation</h2>
+                </div>
+            </div>
+
+            <div class="mockup-card">
+                <div class="mockup-header">
+                    <div class="mockup-title">Comment utiliser les maquettes ?</div>
+                    <div class="mockup-subtitle">Documentation complète</div>
+                </div>
+
+                <div class="mockup-body">
+                    <h4 style="margin-top: 1rem; margin-bottom: 1rem; color: var(--accent);">
+                        <i class="fas fa-download"></i> Formats disponibles
+                    </h4>
+
+                    <h5 style="margin-top: 1.5rem; margin-bottom: 1rem;">
+                        📥 WebP - Optimal pour le Web
+                    </h5>
+                    <p style="font-size: clamp(0.95rem, 2vw, 1.05rem); margin-bottom: 1rem;">
+                        <strong>Avantages :</strong> Compression 25-35% supérieure au PNG, 
+                        idéal pour les emails et sites web. Chargement ultra-rapide.
+                    </p>
+                    <p style="font-size: clamp(0.95rem, 2vw, 1.05rem); margin-bottom: 1rem;">
+                        <strong>Compatible :</strong> Chrome, Firefox, Edge (92+), Safari (16+)
+                    </p>
+                    <p style="font-size: clamp(0.95rem, 2vw, 1.05rem); margin-bottom: 1rem;">
+                        <strong>Utilisé pour :</strong> Sites web, portfolios, applications
+                    </p>
+
+                    <h5 style="margin-top: 1.5rem; margin-bottom: 1rem;">
+                        🖼️ PNG - Universel & Sans perte
+                    </h5>
+                    <p style="font-size: clamp(0.95rem, 2vw, 1.05rem); margin-bottom: 1rem;">
+                        <strong>Avantages :</strong> Compatible partout (100%), sans perte de qualité, 
+                        parfait pour archivage longue durée.
+                    </p>
+                    <p style="font-size: clamp(0.95rem, 2vw, 1.05rem); margin-bottom: 1rem;">
+                        <strong>Compatible :</strong> Tous les navigateurs et logiciels
+                    </p>
+                    <p style="font-size: clamp(0.95rem, 2vw, 1.05rem); margin-bottom: 2rem;">
+                        <strong>Utilisé pour :</strong> Documents, présentation, impression
+                    </p>
+
+                    <hr style="border: 1px solid var(--border-color); margin: 2rem 0;">
+
+                    <h4 style="margin-bottom: 1.5rem; color: var(--accent);">
+                        <i class="fas fa-lightbulb"></i> Conseils d'Utilisation
+                    </h4>
+
+                    <ul style="font-size: clamp(0.95rem, 2vw, 1.05rem); margin-bottom: 2rem;">
+                        <li style="margin-bottom: 0.75rem;">
+                            <strong>Organisation:</strong> Créez un dossier "maquettes-filmflow" 
+                            avec des sous-dossiers (navbar, hero, grid, etc.)
+                        </li>
+                        <li style="margin-bottom: 0.75rem;">
+                            <strong>Nommage:</strong> 01-navbar.webp, 02-hero.png, 
+                            03-grid.webp, etc. Pour faciliter le tri
+                        </li>
+                        <li style="margin-bottom: 0.75rem;">
+                            <strong>Résolution:</strong> Les maquettes sont en haute résolution (1920px+) 
+                            pour imprimer ou agrandir sans perte
+                        </li>
+                        <li style="margin-bottom: 0.75rem;">
+                            <strong>Couleurs:</strong> Si vous changez la palette de couleur, 
+                            utilisez Photoshop/GIMP pour éditer les fichiers PNG
+                        </li>
+                        <li style="margin-bottom: 0.75rem;">
+                            <strong>Droits:</strong> Libre de droit pour usage pédagogique, 
+                            personnel et professionnel
+                        </li>
+                        <li style="margin-bottom: 0;">
+                            <strong>Versioning:</strong> Gardez un historique des versions 
+                            (v1, v2, etc.) si vous modifiez
+                        </li>
+                    </ul>
+
+                    <div class="specs-box">
+                        <strong style="font-size: 1.1rem;">✅ Checklist d'Installation</strong>
+                        <p><span style="display: flex; align-items: center; gap: 0.5rem;"><input type="checkbox"> Créer dossier "maquettes-filmflow"</span></p>
+                        <p><span style="display: flex; align-items: center; gap: 0.5rem;"><input type="checkbox"> Télécharger tous les fichiers WebP/PNG</span></p>
+                        <p><span style="display: flex; align-items: center; gap: 0.5rem;"><input type="checkbox"> Organiser par numéro/nom</span></p>
+                        <p><span style="display: flex; align-items: center; gap: 0.5rem;"><input type="checkbox"> Valider les résolutions en ouvrant</span></p>
+                        <p><span style="display: flex; align-items: center; gap: 0.5rem;"><input type="checkbox"> Adapter couleurs si besoin</span></p>
+                        <p style="margin-bottom: 0;"><span style="display: flex; align-items: center; gap: 0.5rem;"><input type="checkbox"> Utiliser dans votre projet/doc</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <!-- ===== CONTENU PRINCIPAL ====== -->
+
+
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container-lg">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h5><i class="fas fa-film"></i> FilmFlow</h5>
+                    <p>Maquettes complètes de l'application Netflix Movie App PRO</p>
+                    <p>Formation CCP 1 - Développement Web</p>
+                    <p>11 écrans professionnels</p>
+                </div>
+                <div class="footer-section">
+                    <h5><i class="fas fa-download"></i> Téléchargements</h5>
+                    <p>11 maquettes complètes</p>
+                    <p>WebP haute compression</p>
+                    <p>PNG universal compatible</p>
+                    <p>Libre de droit pédagogique</p>
+                </div>
+                <div class="footer-section">
+                    <h5><i class="fas fa-tools"></i> Formats & Specs</h5>
+                    <p>Résolution: 1920px+</p>
+                    <p>Qualité: HD Full Quality</p>
+                    <p>Contrastes: WCAG AAA</p>
+                    <p>Responsive: 320px → 1920px</p>
+                </div>
+                <div class="footer-section">
+                    <h5><i class="fas fa-star"></i> Caractéristiques</h5>
+                    <p>Design Netflix-like</p>
+                    <p>Accessibility AA+</p>
+                    <p>Performance optimisée</p>
+                    <p>Mises à jour régulières</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p style="margin-bottom: 1rem; font-size: clamp(0.95rem, 2vw, 1.05rem);">
+                    © <span id="annee-actuelle"></span> | FilmFlow maquettes professionnelles | Formation CCP 1
+                </p>
+                <p style="margin-bottom: 0; font-size: clamp(0.9rem, 1.8vw, 1rem); opacity: 0.8;">
+                    <strong>Fait avec ❤️ pour les développeurs web en formation</strong><br>
+                    HTML5 • CSS3 • JavaScript • Responsive • Accessible
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== SCROLL TO TOP ===== -->
+    <button id="scrollToTop" aria-label="Retourner au haut de la page" title="Haut de page">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ===== BOOTSTRAP JS ===== -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+
+    <!-- ===== CANVAS DRAWINGS & DOWNLOADS ===== -->
+    <script>
+        // ===== CONFIGURATION =====
+        const colors = {
+            primary: '#dc143c',
+            primaryDark: '#a00a2e',
+            primaryLight: '#ff6b6b',
+            secondary: '#0f0f0f',
+            secondaryLight: '#1a1a1a',
+            secondaryLighter: '#2a2a2a',
+            accent: '#ffc107',
+            text: '#ffffff',
+            textSecondary: '#e0e0e0',
+            border: 'rgba(220, 20, 60, 0.2)',
+            success: '#28a745'
+        };
+
+        // ===== UTILITÉ TEXTE CENTRÉ =====
+        function drawText(ctx, text, x, y, size, color, font = 'Roboto') {
+            ctx.font = `${size}px ${font}`;
+            ctx.fillStyle = color;
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText(text, x, y);
+        }
+
+        function drawTextLeft(ctx, text, x, y, size, color, font = 'Roboto') {
+            ctx.font = `${size}px ${font}`;
+            ctx.fillStyle = color;
+            ctx.textAlign = 'left';
+            ctx.textBaseline = 'middle';
+            ctx.fillText(text, x, y);
+        }
+
+        // ===== CANVAS 1: NAVBAR =====
+        function drawNavbar() {
+            const canvas = document.getElementById('canvas-navbar');
+            if (!canvas) return;
+            canvas.width = 1920;
+            canvas.height = 70;
+            const ctx = canvas.getContext('2d');
+
+            // Background gradient
+            const gradient = ctx.createLinearGradient(0, 0, 0, canvas.height);
+            gradient.addColorStop(0, colors.secondary);
+            gradient.addColorStop(1, colors.secondaryLight);
+            ctx.fillStyle = gradient;
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            // Border bottom
+            ctx.strokeStyle = colors.border;
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.moveTo(0, canvas.height - 2);
+            ctx.lineTo(canvas.width, canvas.height - 2);
+            ctx.stroke();
+
+            // Logo
+            ctx.fillStyle = colors.primary;
+            ctx.font = 'bold 28px Roboto';
+            ctx.textAlign = 'left';
+            ctx.fillText('📽️ FilmFlow', 50, canvas.height / 2);
+
+            // Navigation items
+            const navItems = ['Accueil', 'Films', 'Favoris', 'À propos'];
+            let xPos = 600;
+            ctx.font = '16px Roboto';
+            ctx.fillStyle = colors.textSecondary;
+
+            navItems.forEach((item, idx) => {
+                ctx.fillText(item, xPos, canvas.height / 2);
+                xPos += 200;
+            });
+
+            // Search icon
+            ctx.fillStyle = colors.accent;
+            ctx.font = '18px Arial';
+            ctx.textAlign = 'center';
+            ctx.fillText('🔍', canvas.width - 60, canvas.height / 2);
+        }
+
+        // ===== CANVAS 2: HERO =====
+        function drawHero() {
+            const canvas = document.getElementById('canvas-hero');
+            if (!canvas) return;
+            canvas.width = 1920;
+            canvas.height = 500;
+            const ctx = canvas.getContext('2d');
+
+            // Gradient background
+            const gradient = ctx.createLinearGradient(0, 0, 1920, 500);
+            gradient.addColorStop(0, colors.primary);
+            gradient.addColorStop(0.5, colors.primaryDark);
+            gradient.addColorStop(1, colors.secondary);
+            ctx.fillStyle = gradient;
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            // Decorative circle
+            ctx.fillStyle = 'rgba(255, 255, 255, 0.05)';
+            ctx.beginPath();
+            ctx.arc(1600, -200, 400, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Title
+            drawText(ctx, 'FilmFlow', 960, 150, 80, colors.text);
+
+            // Subtitle
+            drawText(ctx, 'Découvrez les meilleurs films', 960, 240, 32, colors.textSecondary);
+
+            // Description
+            drawText(ctx, 'Une application Netflix-like avec recommandations intelligentes', 960, 290, 20, colors.textSecondary);
+
+            // CTA Button
+            ctx.fillStyle = colors.accent;
+            ctx.fillRect(960 - 150, 340, 300, 60);
+            ctx.fillStyle = colors.secondary;
+            ctx.font = 'bold 24px Roboto';
+            ctx.textAlign = 'center';
+            ctx.fillText('Commencer', 960, 370);
+        }
+
+        // ===== CANVAS 3: GRID =====
+        function drawGrid() {
+            const canvas = document.getElementById('canvas-grid');
+            if (!canvas) return;
+            canvas.width = 1920;
+            canvas.height = 550;
+            const ctx = canvas.getContext('2d');
+
+            // Background
+            ctx.fillStyle = colors.secondary;
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            // Title
+            drawText(ctx, 'Films populaires', 960, 40, 32, colors.accent);
+
+            // Draw film cards
+            const cardWidth = 280;
+            const cardHeight = 420;
+            const gap = 20;
+            const startX = 370;
+            const startY = 100;
+
+            for (let i = 0; i < 4; i++) {
+                const x = startX + (i * (cardWidth + gap));
+
+                // Card background
+                ctx.fillStyle = colors.secondaryLight;
+                ctx.fillRect(x, startY, cardWidth, cardHeight);
+
+                // Poster
+                ctx.fillStyle = colors.primary;
+                ctx.fillRect(x, startY, cardWidth, 350);
+
+                // Title
+                ctx.fillStyle = colors.text;
+                ctx.font = 'bold 14px Roboto';
+                ctx.textAlign = 'center';
+                ctx.fillText(`Film ${i + 1}`, x + cardWidth / 2, startY + 375);
+
+                // Rating
+                ctx.fillStyle = colors.accent;
+                ctx.font = '12px Roboto';
+                ctx.fillText('⭐ 8.5/5', x + cardWidth / 2, startY + 405);
+            }
+        }
+
+        // ===== CANVAS 4: MODAL =====
+        function drawModal() {
+            const canvas = document.getElementById('canvas-modal');
+            if (!canvas) return;
+            canvas.width = 900;
+            canvas.height = 650;
+            const ctx = canvas.getContext('2d');
+
+            // Background
+            ctx.fillStyle = colors.secondaryLight;
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            // Border
+            ctx.strokeStyle = colors.accent;
+            ctx.lineWidth = 3;
+            ctx.strokeRect(0, 0, canvas.width, canvas.height);
+
+            // Header
+            ctx.fillStyle = colors.primary;
+            ctx.fillRect(0, 0, canvas.width, 60);
+
+            // Title
+            drawText(ctx, 'TITRE DU FILM', canvas.width / 2, 30, 28, colors.text);
+
+            // Close button
+            ctx.fillStyle = colors.text;
+            ctx.font = 'bold 28px Arial';
+            ctx.textAlign = 'right';
+            ctx.fillText('✕', canvas.width - 30, 30);
+
+            // Poster
+            ctx.fillStyle = colors.primary;
+            ctx.fillRect(40, 80, 250, 350);
+
+            // Info section
+            const infoX = 320;
+            ctx.fillStyle = colors.textSecondary;
+            ctx.font = '14px Roboto';
+            ctx.textAlign = 'left';
+
+            drawTextLeft(ctx, '⭐ Note : 8.5/5', infoX, 100, 16, colors.accent);
+            drawTextLeft(ctx, '📅 Année : 2023', infoX, 140, 16, colors.textSecondary);
+            drawTextLeft(ctx, '⏱️ Durée : 160 minutes', infoX, 180, 16, colors.textSecondary);
+            drawTextLeft(ctx, '🎭 Genres : Action, Drame', infoX, 220, 16, colors.accent);
+
+            // Synopsis
+            ctx.fillStyle = colors.textSecondary;
+            drawTextLeft(ctx, 'Synopsis:', infoX, 270, 14, colors.accent);
+            ctx.font = '12px Roboto';
+            drawTextLeft(ctx, 'Un film extraordinaire avec une histoire captivante et', infoX, 295, 12, colors.textSecondary);
+            drawTextLeft(ctx, 'des personnages mémorables...', infoX, 315, 12, colors.textSecondary);
+
+            // Providers
+            ctx.fillStyle = colors.accent;
+            ctx.font = 'bold 14px Roboto';
+            ctx.textAlign = 'left';
+            ctx.fillText('Disponible sur :', infoX, 380);
+
+            // Provider logos
+            ctx.fillStyle = colors.primary;
+            ctx.fillRect(infoX, 400, 50, 30);
+            ctx.fillRect(infoX + 70, 400, 50, 30);
+            ctx.fillRect(infoX + 140, 400, 50, 30);
+        }
+
+        // ===== CANVAS 5: TRAILER =====
+        function drawTrailer() {
+            const canvas = document.getElementById('canvas-trailer');
+            if (!canvas) return;
+            canvas.width = 1920;
+            canvas.height = 1080;
+            const ctx = canvas.getContext('2d');
+
+            // Background
+            ctx.fillStyle = colors.secondary;
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            // Video player container
+            ctx.fillStyle = colors.secondaryLight;
+            ctx.fillRect(100, 100, 1720, 880);
+
+            // Play button
+            ctx.fillStyle = 'rgba(220, 20, 60, 0.9)';
+            ctx.beginPath();
+            ctx.arc(960, 540, 80, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Play triangle
+            ctx.fillStyle = colors.text;
+            ctx.beginPath();
+            ctx.moveTo(930, 500);
+            ctx.lineTo(930, 580);
+            ctx.lineTo(1000, 540);
+            ctx.closePath();
+            ctx.fill();
+
+            // Video label
+            drawText(ctx, '🎥 bande-annonce officielle YouTube', 960, 100, 24, colors.textSecondary);
+
+            // Controls bar
+            ctx.fillStyle = colors.border;
+            ctx.fillRect(100, 980, 1720, 100);
+
+            drawTextLeft(ctx, '▶ Pause', 130, 1030, 14, colors.textSecondary);
+            drawTextLeft(ctx, '00:00 / 2:34', 230, 1030, 14, colors.textSecondary);
+        }
+
+        // ===== CANVAS 6: PROVIDERS =====
+        function drawProviders() {
+            const canvas = document.getElementById('canvas-providers');
+            if (!canvas) return;
+            canvas.width = 1200;
+            canvas.height = 280;
+            const ctx = canvas.getContext('2d');
+
+            // Background
+            ctx.fillStyle = colors.secondary;
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            // Title
+            drawText(ctx, '📺 Disponible sur les plateformes suivantes', 600, 40, 24, colors.accent);
+
+            // Providers
+            const providers = ['Netflix', 'Prime\nVideo', 'Disney+', 'AppleTV+'];
+            let xPos = 280;
+
+            providers.forEach((provider, idx) => {
+                // Provider box
+                ctx.fillStyle = colors.primary;
+                ctx.fillRect(xPos, 90, 80, 80);
+
+                // Border
+                ctx.strokeStyle = colors.accent;
+                ctx.lineWidth = 2;
+                ctx.strokeRect(xPos, 90, 80, 80);
+
+                // Provider text
+                ctx.fillStyle = colors.text;
+                ctx.font = 'bold 11px Roboto';
+                ctx.textAlign = 'center';
+                ctx.fillText(provider, xPos + 40, 130);
+
+                xPos += 200;
+            });
+
+            // Category
+            drawText(ctx, 'Streaming (abonnement)', 600, 240, 16, colors.textSecondary);
+        }
+
+        // ===== CANVAS 7: RECOMMENDATIONS =====
+        function drawRecommendations() {
+            const canvas = document.getElementById('canvas-recommendations');
+            if (!canvas) return;
+            canvas.width = 1920;
+            canvas.height = 380;
+            const ctx = canvas.getContext('2d');
+
+            // Background
+            ctx.fillStyle = colors.secondary;
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            // Title
+            drawText(ctx, '🔥 Films similaires que vous aimerez', 960, 40, 28, colors.accent);
+
+            // Draw 8 recommendation cards
+            const cardWidth = 120;
+            const cardHeight = 180;
+            const gap = 15;
+            const startX = 430;
+            const startY = 90;
+
+            for (let i = 0; i < 8; i++) {
+                const x = startX + (i * (cardWidth + gap));
+
+                // Card
+                ctx.fillStyle = colors.secondaryLight;
+                ctx.fillRect(x, startY, cardWidth, cardHeight);
+
+                // Border
+                ctx.strokeStyle = colors.accent;
+                ctx.lineWidth = 2;
+                ctx.strokeRect(x, startY, cardWidth, cardHeight);
+
+                // Poster
+                ctx.fillStyle = colors.primary;
+                ctx.fillRect(x, startY, cardWidth, 150);
+
+                // Rating
+                ctx.fillStyle = colors.accent;
+                ctx.font = 'bold 10px Roboto';
+                ctx.textAlign = 'center';
+                ctx.fillText('⭐ 8.2', x + cardWidth / 2, startY + 170);
+            }
+        }
+
+        // ===== CANVAS 8: FAVORITES =====
+        function drawFavorites() {
+            const canvas = document.getElementById('canvas-favorites');
+            if (!canvas) return;
+            canvas.width = 1920;
+            canvas.height = 350;
+            const ctx = canvas.getContext('2d');
+
+            // Background
+            ctx.fillStyle = colors.secondary;
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            // Title
+            drawText(ctx, '❤️ Mes favoris (4)', 960, 40, 26, colors.primary);
+
+            // Draw 6 cards
+            const cardWidth = 120;
+            const cardHeight = 180;
+            const gap = 30;
+            const startX = 530;
+            const startY = 90;
+
+            for (let i = 0; i < 6; i++) {
+                const x = startX + (i * (cardWidth + gap));
+
+                if (i < 4) {
+                    // Favorite card
+                    ctx.fillStyle = colors.secondaryLight;
+                    ctx.fillRect(x, startY, cardWidth, cardHeight);
+
+                    // Poster
+                    ctx.fillStyle = colors.primary;
+                    ctx.fillRect(x, startY, cardWidth, 180);
+
+                    // Heart
+                    ctx.fillStyle = colors.accent;
+                    ctx.font = '24px Arial';
+                    ctx.textAlign = 'center';
+                    ctx.fillText('❤️', x + cardWidth / 2, startY + 90);
+                } else {
+                    // Empty slot
+                    ctx.strokeStyle = colors.border;
+                    ctx.lineWidth = 2;
+                    ctx.strokeRect(x, startY, cardWidth, cardHeight);
+
+                    ctx.fillStyle = colors.textSecondary;
+                    ctx.font = '20px Arial';
+                    ctx.textAlign = 'center';
+                    ctx.fillText('+', x + cardWidth / 2, startY + 90);
+                }
+            }
+        }
+
+        // ===== CANVAS 9: REVIEWS =====
+        function drawReviews() {
+            const canvas = document.getElementById('canvas-reviews');
+            if (!canvas) return;
+            canvas.width = 900;
+            canvas.height = 450;
+            const ctx = canvas.getContext('2d');
+
+            // Background
+            ctx.fillStyle = colors.secondary;
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            // Form title
+            drawText(ctx, 'Ajouter votre avis', 450, 30, 20, colors.accent);
+
+            // Stars
+            drawText(ctx, '⭐ ⭐ ⭐ ⭐ ⭐', 450, 80, 24, colors.accent);
+
+            // Textarea
+            ctx.strokeStyle = colors.border;
+            ctx.lineWidth = 2;
+            ctx.strokeRect(50, 110, 800, 100);
+
+            ctx.fillStyle = colors.textSecondary;
+            ctx.font = '14px Roboto';
+            ctx.textAlign = 'left';
+            ctx.fillText('Votre commentaire...', 70, 135);
+
+            // Submit button
+            ctx.fillStyle = colors.primary;
+            ctx.fillRect(50, 230, 800, 40);
+
+            ctx.fillStyle = colors.text;
+            ctx.font = 'bold 16px Roboto';
+            ctx.textAlign = 'center';
+            ctx.fillText('Soumettre l\'avis', 450, 255);
+
+            // Existing review
+            ctx.strokeStyle = colors.primary;
+            ctx.lineWidth = 3;
+            ctx.strokeRect(50, 300, 800, 130);
+
+            ctx.fillStyle = colors.textSecondary;
+            ctx.font = '13px Roboto';
+            ctx.textAlign = 'left';
+            ctx.fillText('⭐⭐⭐⭐ - "Un excellent film !"  - 15/12/2025', 90, 330);
+            ctx.fillText('Commentaire : L\'histoire est captivante et les acteurs sont excellents !', 90, 360);
+        }
+
+        // ===== CANVAS 10: MOBILE =====
+        function drawMobile() {
+            const canvas = document.getElementById('canvas-mobile');
+            if (!canvas) return;
+            canvas.width = 320;
+            canvas.height = 800;
+            const ctx = canvas.getContext('2d');
+
+            // Phone frame
+            ctx.strokeStyle = '#333';
+            ctx.lineWidth = 12;
+            ctx.strokeRect(0, 0, 320, 800);
+            ctx.fillStyle = '#000';
+            ctx.fillRect(0, 0, 320, 800);
+
+            // Status bar
+            ctx.fillStyle = colors.secondary;
+            ctx.fillRect(0, 0, 320, 30);
+            ctx.fillStyle = colors.text;
+            ctx.font = 'bold 12px Arial';
+            ctx.textAlign = 'center';
+            ctx.fillText('9:41', 160, 20);
+
+            // Navbar
+            ctx.fillStyle = colors.secondary;
+            ctx.fillRect(0, 30, 320, 50);
+
+            ctx.fillStyle = colors.primary;
+            ctx.font = 'bold 14px Roboto';
+            ctx.textAlign = 'left';
+            ctx.fillText('📽️ FilmFlow', 10, 62);
+
+            ctx.fillStyle = colors.text;
+            ctx.font = 'bold 16px Arial';
+            ctx.textAlign = 'right';
+            ctx.fillText('☰', 310, 62);
+
+            // Hero
+            const heroGradient = ctx.createLinearGradient(0, 80, 0, 200);
+            heroGradient.addColorStop(0, colors.primary);
+            heroGradient.addColorStop(1, colors.primaryDark);
+            ctx.fillStyle = heroGradient;
+            ctx.fillRect(0, 80, 320, 120);
+
+            ctx.fillStyle = colors.text;
+            ctx.font = 'bold 20px Roboto';
+            ctx.textAlign = 'center';
+            ctx.fillText('FilmFlow', 160, 130);
+
+            ctx.fillStyle = colors.accent;
+            ctx.fillRect(40, 160, 240, 30);
+
+            ctx.fillStyle = colors.secondary;
+            ctx.font = 'bold 12px Roboto';
+            ctx.fillText('Commencer', 160, 177);
+
+            // Movies (1 column mobile)
+            let yPos = 220;
+            for (let i = 0; i < 3; i++) {
+                // Card
+                ctx.fillStyle = colors.secondaryLight;
+                ctx.fillRect(20, yPos, 280, 130);
+
+                // Poster
+                ctx.fillStyle = colors.primary;
+                ctx.fillRect(20, yPos, 280, 100);
+
+                // Info
+                ctx.fillStyle = colors.textSecondary;
+                ctx.font = '12px Roboto';
+                ctx.textAlign = 'left';
+                ctx.fillText(`Film ${i + 1}`, 30, yPos + 120);
+
+                yPos += 150;
+            }
+        }
+
+        // ===== CANVAS 11: COLORS =====
+        function drawColors() {
+            const canvas = document.getElementById('canvas-colors');
+            if (!canvas) return;
+            canvas.width = 1200;
+            canvas.height = 300;
+            const ctx = canvas.getContext('2d');
+
+            // Background
+            ctx.fillStyle = colors.secondary;
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            // Color swatches
+            const swatches = [
+                { name: 'Primaire', color: colors.primary, hex: '#dc143c' },
+                { name: 'Accent', color: colors.accent, hex: '#ffc107' },
+                { name: 'Noir', color: colors.secondary, hex: '#0f0f0f' },
+                { name: 'Blanc', color: colors.text, hex: '#ffffff' },
+                { name: 'Gris Clair', color: colors.textSecondary, hex: '#e0e0e0' },
+                { name: 'Noir Light', color: colors.secondaryLight, hex: '#1a1a1a' }
+            ];
+
+            let xPos = 50;
+            swatches.forEach(swatch => {
+                // Swatch box
+                ctx.fillStyle = swatch.color;
+                ctx.fillRect(xPos, 50, 150, 100);
+
+                // Border
+                ctx.strokeStyle = swatch.name === 'Blanc' ? colors.secondary : colors.border;
+                ctx.lineWidth = 2;
+                ctx.strokeRect(xPos, 50, 150, 100);
+
+                // Name
+                ctx.fillStyle = swatch.name === 'Blanc' || swatch.name === 'Gris Clair' ? colors.secondary : colors.text;
+                ctx.font = 'bold 14px Roboto';
+                ctx.textAlign = 'center';
+                ctx.fillText(swatch.name, xPos + 75, 200);
+
+                // Hex
+                ctx.font = '12px Roboto';
+                ctx.fillText(swatch.hex, xPos + 75, 225);
+
+                xPos += 180;
+            });
+        }
+
+        // ===== TÉLÉCHARGEMENT =====
+        function downloadCanvas(canvasName, format) {
+            let canvas;
+
+            switch(canvasName) {
+                case 'navbar': canvas = document.getElementById('canvas-navbar'); break;
+                case 'hero': canvas = document.getElementById('canvas-hero'); break;
+                case 'grid': canvas = document.getElementById('canvas-grid'); break;
+                case 'modal': canvas = document.getElementById('canvas-modal'); break;
+                case 'trailer': canvas = document.getElementById('canvas-trailer'); break;
+                case 'providers': canvas = document.getElementById('canvas-providers'); break;
+                case 'recommendations': canvas = document.getElementById('canvas-recommendations'); break;
+                case 'favorites': canvas = document.getElementById('canvas-favorites'); break;
+                case 'reviews': canvas = document.getElementById('canvas-reviews'); break;
+                case 'mobile': canvas = document.getElementById('canvas-mobile'); break;
+                case 'colors': canvas = document.getElementById('canvas-colors'); break;
+            }
+
+            if (!canvas) return;
+
+            // Conversion
+            canvas.toBlob(blob => {
+                const url = URL.createObjectURL(blob);
+                const link = document.createElement('a');
+                link.href = url;
+                link.download = `${canvasName}-filmflow.${format === 'webp' ? 'webp' : 'png'}`;
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+                URL.revokeObjectURL(url);
+
+                showToast(`✅ ${canvasName}.${format} téléchargé avec succès !`);
+            }, `image/${format === 'webp' ? 'webp' : 'png'}`, 0.95);
+        }
+
+        // ===== TOAST NOTIFICATION =====
+        function showToast(message) {
+            const toast = document.createElement('div');
+            toast.className = 'toast-notification';
+            toast.innerHTML = `<i class="fas fa-check-circle"></i> ${message}`;
+            document.body.appendChild(toast);
+
+            setTimeout(() => {
+                toast.style.animation = 'slideInLeft 0.4s ease reverse';
+                setTimeout(() => toast.remove(), 400);
+            }, 2500);
+        }
+
+        // ===== SCROLL TO TOP =====
+        const scrollToTopBtn = document.getElementById('scrollToTop');
+
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollToTopBtn.classList.add('show');
+            } else {
+                scrollToTopBtn.classList.remove('show');
+            }
+        });
+
+        scrollToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // ===== INITIALISATION =====
+        window.addEventListener('load', () => {
+            drawNavbar();
+            drawHero();
+            drawGrid();
+            drawModal();
+            drawTrailer();
+            drawProviders();
+            drawRecommendations();
+            drawFavorites();
+            drawReviews();
+            drawMobile();
+            drawColors();
+        });
+
+        // Redraw on resize
+        window.addEventListener('resize', () => {
+            drawNavbar();
+            drawHero();
+            drawGrid();
+            drawModal();
+            drawTrailer();
+            drawProviders();
+            drawRecommendations();
+            drawFavorites();
+            drawReviews();
+            drawMobile();
+            drawColors();
+        });
+    </script>
+
+
+       <script>
+    // Fonction pour mettre à jour l'année automatiquement
+    function mettreAJourAnnee() {
+        // Récupère la date actuelle
+        const maintenant = new Date();
+
+        // Récupère uniquement l'année (format français = identique)
+        const annee = maintenant.getFullYear();
+
+        // Insère l'année dans le HTML
+        document.getElementById("annee-actuelle").textContent = annee;
+    }
+
+    // Appel de la fonction au chargement de la page
+    mettreAJourAnnee();
+</script>
+</body>
+</html>
